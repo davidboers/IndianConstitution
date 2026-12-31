@@ -6,7 +6,7 @@ const ratification_data = await fetch(`${baseurl}/static/data/ratification.json`
 // Set up amendment selection
 
 const $select = $("#amendment");
-for (let a = 1; a <= 106; a++) {
+for (let a = 1; a <= 107; a++) {
     let $option = $(`<option value="${a}">${a}</option>`);
     $option.appendTo($select);
 }
@@ -69,13 +69,13 @@ async function updatedSelectedAmendment(selected_version) {
         }
 
         $container.find('ins, .ins').each(function () {
-            if ($(this).text().trim().length) { 
+            if ($(this).text().trim().length) {
                 stats.words_added += $(this).text().match(/\S+/gm).length;
             }
         });
 
         $container.find('del, .del').each(function () {
-            if ($(this).text().trim().length) { 
+            if ($(this).text().trim().length) {
                 stats.words_deleted += $(this).text().match(/\S+/gm).length;
             }
         });

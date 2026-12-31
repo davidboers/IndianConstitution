@@ -1407,5 +1407,46 @@
             "Uttarakhand": "",
             "West Bengal": ""
         }
+    },
+    "107": {
+        "id": "india-2019",
+        "states": {
+            "Andaman and Nicobar Islands": "no vote",
+            "Andhra Pradesh": "ratified",
+            "Arunachal Pradesh": "ratified",
+            "Assam": "ratified",
+            "Bihar": "ratified",
+            "Chandigarh": "no vote",
+            "Chhattisgarh": "ratified",
+            "Dadra and Nagar Haveli": "no vote",
+            "Daman and Diu": "no vote",
+            "Delhi": "ratified",
+            "Goa": "ratified",
+            "Gujarat": "ratified",
+            "Haryana": "ratified",
+            "Himachal Pradesh": "not ratified",
+            "Jammu and Kashmir": "",
+            "Jharkhand": "not ratified",
+            "Karnataka": "not ratified",
+            "Kerala": "not ratified",
+            "Lakshadweep": "no vote",
+            "Madhya Pradesh": "ratified",
+            "Maharashtra": "ratified",
+            "Manipur": "ratified",
+            "Meghalaya": "ratified",
+            "Mizoram": "ratified",
+            "Nagaland": "ratified",
+            "Odisha": "ratified",
+            "Puducherry": "ratified",
+            "Punjab": "not ratified",
+            "Rajasthan": "ratified",
+            "Sikkim": "ratified",
+            "Tamil Nadu": "not ratified",
+            "Telangana": "not ratified",
+            "Tripura": "ratified",
+            "Uttar Pradesh": "ratified",
+            "Uttarakhand": "ratified",
+            "West Bengal": "ratified"
+        }
     }
 }

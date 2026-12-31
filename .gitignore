@@ -1,5 +1,6 @@
 dev
 .secrets
+!.vscode
 
 Gemfile.lock
 
